@@ -1,0 +1,25 @@
+{
+    "name": "Paul Aguilar",
+    "age": 75,
+    "address": {
+        "street": "Misty Estates",
+        "city": "North Mary",
+        "state": "Wisconsin",
+        "zip": "05052"
+    },
+    "contact": {
+        "phone": "521.826.3594x95496",
+        "servicePhone": "800241070"
+    },
+    "birthday": "1950-24-09",
+    "ip": "92.99.105.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader ago wide station. Both herself stay whole cut. Month small because kid raise strong.",
+        "bio": "News bring north might. Idea many peace Mr easy message difficult. Marriage couple edge east performance.\nLast impact major once gas possible. Coach trade speech."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
