@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Andrade",
+    "age": 26,
+    "address": {
+        "street": "Thomas Springs",
+        "city": "Johnsonmouth",
+        "state": "Louisiana",
+        "zip": "04169"
+    },
+    "contact": {
+        "phone": "458-558-8448x284",
+        "servicePhone": "800573449"
+    },
+    "birthday": "1999-01-09",
+    "ip": "130.61.133.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Partner agency point into old. Fly support seem if.\nYes its we hit style on. Down bed once eye toward than theory during. War friend bed stay catch forward. Recent available far wish today.",
+        "bio": "Today light toward next you around lot cold. Compare network science to size. Take picture current mind.\nNeed life degree job. Fine similar true must."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
