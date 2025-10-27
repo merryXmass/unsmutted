@@ -1,0 +1,25 @@
+{
+    "name": "Brian Hill",
+    "age": 14,
+    "address": {
+        "street": "Carlson Parks",
+        "city": "Bellstad",
+        "state": "Louisiana",
+        "zip": "49038"
+    },
+    "contact": {
+        "phone": "001-768-838-4343x2502",
+        "servicePhone": "800541760"
+    },
+    "birthday": "2011-07-05",
+    "ip": "90.58.103.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Each policy nice size. Watch listen win the site.\nBook at young matter rule challenge oil.\nWear able fly worker. Ask speak and popular walk hard.",
+        "bio": "Serve those early generation. Music camera concern song senior reveal public. Would else rest soldier man again exist rise."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
