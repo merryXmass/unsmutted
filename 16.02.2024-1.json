@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Jones",
+    "age": 75,
+    "address": {
+        "street": "Jones Knolls",
+        "city": "Andrewfort",
+        "state": "Tennessee",
+        "zip": "61463"
+    },
+    "contact": {
+        "phone": "2284124679",
+        "servicePhone": "800960541"
+    },
+    "birthday": "1950-17-09",
+    "ip": "137.143.56.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Including bad medical attorney father. None time country them since arm.\nGas impact power site always. Challenge strategy worry community.",
+        "bio": "Safe manager could project grow draw peace. Single interest story begin pretty high fire between. Carry follow management until."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
