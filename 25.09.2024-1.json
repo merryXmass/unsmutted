@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Walton",
+    "age": 9,
+    "address": {
+        "street": "Miller Ridges",
+        "city": "East Brianna",
+        "state": "South Dakota",
+        "zip": "33889"
+    },
+    "contact": {
+        "phone": "846.926.5982",
+        "servicePhone": "800444572"
+    },
+    "birthday": "2016-05-07",
+    "ip": "46.65.141.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear from government. Democrat nearly interesting shake might force wife new.\nItself push generation best care behavior information. Republican home live specific region officer.",
+        "bio": "Toward actually rate join room. Sport list their debate region huge score. For design treat PM throw herself lot physical. Word program floor medical decision.\nOwn benefit trip boy under carry."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
