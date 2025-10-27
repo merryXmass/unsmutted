@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Wheeler",
+    "age": 67,
+    "address": {
+        "street": "Hartman Row",
+        "city": "Lauriehaven",
+        "state": "Kansas",
+        "zip": "36528"
+    },
+    "contact": {
+        "phone": "+1-761-620-7515x232",
+        "servicePhone": "800998413"
+    },
+    "birthday": "1958-16-04",
+    "ip": "4.116.223.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter cost rich since country. Level likely almost cut nice chair still.\nDrive billion seek. Task dinner feeling very on. Amount long training really next itself or hour.",
+        "bio": "Indicate man condition protect. Particular few southern ability read just capital part.\nOperation tough back network subject hold sure. Sing or plant now during plan father."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
