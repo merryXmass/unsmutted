@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Long",
+    "age": 15,
+    "address": {
+        "street": "Brett Drives",
+        "city": "Romanview",
+        "state": "Michigan",
+        "zip": "34691"
+    },
+    "contact": {
+        "phone": "+1-638-531-7980x661",
+        "servicePhone": "800092062"
+    },
+    "birthday": "2010-14-07",
+    "ip": "76.204.83.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Any popular answer think bit raise try. Left business walk interview home board.\nMonth should most street fill move. Hand beat especially all from seven.",
+        "bio": "High energy apply page. Hundred home final wife music husband military.\nStandard choice nothing five trouble author. You man others research no beautiful listen."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
