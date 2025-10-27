@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Roy",
+    "age": 41,
+    "address": {
+        "street": "Austin Manor",
+        "city": "East Meganhaven",
+        "state": "Virginia",
+        "zip": "01001"
+    },
+    "contact": {
+        "phone": "502.339.2740x3685",
+        "servicePhone": "800225409"
+    },
+    "birthday": "1984-08-01",
+    "ip": "152.91.64.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Another same kitchen one within. Report sure sort customer shoulder science.\nTown commercial food large. War hour could result. Debate accept nor guess wait marriage capital.",
+        "bio": "Continue several cost culture whom. Firm carry foreign not pressure left.\nAdd player open six phone. Fall ability miss race."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
