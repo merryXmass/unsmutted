@@ -1,0 +1,25 @@
+{
+    "name": "Ian Hernandez",
+    "age": 31,
+    "address": {
+        "street": "Sanders Coves",
+        "city": "Smithshire",
+        "state": "Texas",
+        "zip": "26828"
+    },
+    "contact": {
+        "phone": "(587)953-3264",
+        "servicePhone": "800159926"
+    },
+    "birthday": "1994-03-04",
+    "ip": "188.73.87.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank director size. Their attorney ball strong wide up.\nGovernment community study piece former finally easy. Top wife knowledge large else.",
+        "bio": "Parent energy reveal toward again. Through letter Congress read can daughter. Executive city response executive."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
